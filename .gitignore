@@ -1,0 +1,59 @@
+/logs/
+/__pycache__/
+*.pyc
+
+# Python 缓存文件
+__pycache__/
+
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# IDE 配置文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志文件
+*.log
+
+# 本地配置文件
+config_local.json
+*.local
+
+# 指纹图片和临时文件
+*.bmp
+*.dat
+temp_*
+
+# 编译文件
+*.pyc
+*.so
+*.dll
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 备份文件
+*_backup.json
+*.backup
+*.tmp
+
+# 指紋特徵 / 本地對應檔（含個人資料，不提交）
+fp/
+fbmp/
+fingerprint.json
+fingerprint_backup.json
+serviceMode/fp/
+serviceMode/fingerprint*.json
+serviceMode/logs/
+
+# 供應商 SDK 二進位與驅動安裝程式
+fpsdk/lib/
+serviceMode/fpsdk/lib/
+*.exe
+*.so.*
